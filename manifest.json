@@ -1,0 +1,43 @@
+{
+  "name": "Ronni GSM - Taller Pro",
+  "short_name": "Ronni GSM",
+  "description": "Sistema de gestión para taller de reparación de celulares",
+  "start_url": "./ronni_gsm.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00e5ff",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["business", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Nueva Ficha",
+      "short_name": "Nueva",
+      "description": "Crear nueva ficha de cliente",
+      "url": "./ronni_gsm.html#nueva",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Clientes",
+      "short_name": "Clientes",
+      "description": "Ver todos los clientes",
+      "url": "./ronni_gsm.html#clientes",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
